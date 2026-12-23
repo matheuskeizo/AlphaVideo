@@ -16,16 +16,6 @@ Cada serviço tem uma página própria, com o que é entregue, os equipamentos u
 - **Contato direto** por WhatsApp, Instagram e YouTube
 - **Layout responsivo** para celular, tablet e desktop
 
-## Telas
-
-| Serviços | Construções |
-| :---: | :---: |
-| ![Cards de serviços na página inicial](docs/servicos.jpg) | ![Página do serviço de construções](docs/construcoes.jpg) |
-
-| Sobre | Celular |
-| :---: | :---: |
-| ![Página Sobre com abas](docs/sobre.jpg) | <img src="docs/home-mobile.jpg" alt="Página inicial no celular" width="220"> |
-
 ## Tecnologias
 
 | Tecnologia | Onde entra |
